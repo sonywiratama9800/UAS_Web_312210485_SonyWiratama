@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteRule ^(.*)$ public/$1 [L]
+
+# Disable directory browsing
+Options -Indexes
+
+# Protect sensitive files
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

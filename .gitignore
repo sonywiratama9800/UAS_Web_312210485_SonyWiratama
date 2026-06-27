@@ -1,0 +1,42 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor dan IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Dependency / build artifacts
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+npm-shrinkwrap.json
+
+# PHP / CodeIgniter
+backend-api/.env
+backend-api/writable/
+backend-api/vendor/
+backend-api/logs/
+backend-api/tests/
+
+# File sementara
+*.log
+*.cache
+*.tmp
+*.temp
+
+# Database lokal
+*.sql
+
+# Frontend
+frontend-spa/.env
+
+# Lainnya
+*.zip
+*.tar.gz
+*.rar
